@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[64],{1078:function(t,a,c){"use strict";c.r(a);c(0),c(12);var e=c(42),r=c(77),n=c(191),s=c(50),i=c(172),b=c(163),o=c(6),j=c(4).h;a.default=t=>{let{script:a,async:c=!0,tagularDetails:l,pollName:p}=t;return Object(n.a)(()=>{const t=Object(r.a)(),n=Object(e.b)({url:a,correlationId:t});Object(s.a)()&&!Object(i.a)()&&(Object(b.a)(n,!1,{async:c}).then(()=>{p&&hj("trigger",p)}).catch(()=>{}),Object(o.o)(l,t))}),j("div",{"data-testid":"script"})}}}]);
+//# sourceMappingURL=script-f528c.js.map

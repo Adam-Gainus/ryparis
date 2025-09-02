@@ -1,0 +1,356 @@
+@font-face {
+    font-family : 'XfinityBrownWeb-Bold';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/d4b3e162de98cb3f43636cde35fcc00e89f83fdf.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/1ccbf188da2dd4565c47b990c13da23365f1251e.woff") format("woff");
+    font-weight : 700;
+    font-style  : normal;
+}
+
+@font-face {
+    font-family : 'XFINITYStandardTT';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/6c42a98cfc6fa0c435b36f2a42509d71ccef627c.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/9c8b95b41012f79de6dff19b5722e4ceba3b98b9.woff") format("woff"),
+    url("https://cdn.flashtalking.com/93411/fonts/4b519c62d8912d01963a2179b2262b7fd093a8c0.ttf") format("truetype");
+    font-weight : 400;
+    font-style  : normal;
+}
+
+@font-face {
+    font-family : 'XFINITYStandardTT-Bold';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/bf2f2b3424a5148dfa724c2fdfb63d7f5d3b61c4.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/e47e07c11abfd771eb540bb9e07e9fec9e119c72.woff") format("woff"),
+    url("https://cdn.flashtalking.com/93411/fonts/ed356a21dc6474b5ae9b308808995af6ea4551f7.ttf") format("truetype");
+    font-weight : 700;
+    font-style  : normal;
+}
+
+@font-face {
+    font-family : 'XfinityBrownWeb Light Web';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Light.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Light.woff") format("woff"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Light.ttf") format("truetype");
+    font-weight : 700;
+    font-style  : normal;
+}
+
+@font-face {
+    font-family : 'XfinityBrownWeb-Regular';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Regular.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Regular.woff") format("woff"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-Regular.ttf") format("truetype");
+    font-weight : 700;
+    font-style  : normal;
+}
+
+@font-face {
+    font-family : 'XfinityBrownWeb-BoldItalic';
+    src         : url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-BoldItalic.woff2") format("woff2"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-BoldItalic.woff") format("woff"),
+    url("https://cdn.flashtalking.com/93411/fonts/XfinityBrownWeb-BoldItalic.ttf") format("truetype");
+    font-weight : 700;
+    font-style  : normal;
+}
+
+@font-face {
+  font-family : 'XSans-Regular';
+  src         : url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Regular.woff2") format("woff2"),
+  url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Regular.woff") format("woff");
+  font-weight : 400;
+  font-style  : normal;
+}
+
+@font-face {
+  font-family : 'XSans-Medium';
+  src         : url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Medium.woff2") format("woff2"),
+  url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Medium.woff") format("woff");
+  font-weight : 400;
+  font-style  : normal;
+}
+
+@font-face {
+  font-family : 'XSans-Bold';
+  src         : url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Bold.woff2") format("woff2"),
+  url("https://cdn.flashtalking.com/181602/XSans_fonts/XSans_Bold.woff") format("woff");
+  font-weight : 700;
+  font-style  : normal;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline; }
+
+html {
+  line-height: 1; }
+
+ol, ul {
+  list-style: none; }
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0; }
+
+caption, th, td {
+  text-align: left;
+  font-weight: normal;
+  vertical-align: middle; }
+
+q, blockquote {
+  quotes: none; }
+  q:before, q:after, blockquote:before, blockquote:after {
+    content: "";
+    content: none; }
+
+a img {
+  border: none; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
+  display: block; }
+
+*, :before, :after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box; }
+
+.abs-pos, #wrapper {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 300px;
+  height: 250px;
+  overflow: hidden; }
+
+#wrapper {
+  background-color:#fff;
+  color:#fff;
+  position: relative;
+  visibility: hidden;
+  font-family:'XSans-Regular';
+  font-weight: normal;
+  font-style: normal;
+  -webkit-font-smoothing: none;
+  -webkit-font-smoothing: antialiased;
+  border: 1px solid #CFCBF0; }
+
+#wrapper.show {
+    visibility: visible;
+}
+
+
+.cta_container{
+    height:auto;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    margin:auto;
+
+
+}
+
+.cta{
+    position: static !important;
+    /*display: inline-block;*/
+    background: #5A24B8;
+    border-radius: 6px;
+    font-family : 'XSans-Medium';
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    padding: 7px 0px;
+    margin: auto;
+    letter-spacing: 0px;
+    text-align:center;
+    height:30px;
+    width:102px;
+    color:#fff;
+}
+
+#bg, #bg_ef, #adImage, #logo, #logo_ef {
+  width:300px;
+  height:250px;
+  background-size: contain;
+}
+
+#f1_copy, #f1_copy_glow {
+  font-family:'XSans-Regular';
+  font-size:24px;
+  line-height:26px;
+  letter-spacing:-.4px;
+  color:#5A24B8;
+}
+
+
+#f2_copy {
+  width:300px;
+  height:250px;
+  font-size:24px;
+  line-height:26px;
+  letter-spacing:-.12px;
+  color:#5A24B8;
+}
+
+#f3_copy {
+  width:300px;
+  height:250px;
+  font-size:24px;
+  line-height:26px;
+  letter-spacing:-.5px;
+  color:#5A24B8;
+}
+
+#f1_copy_glow {
+  text-shadow:1px 1px 10px #fff, 1px 1px 10px #fff;
+}
+
+#legal, #disclaimer1, #disclaimer2 {
+  font-size:7px;
+  font-family : 'XFINITYStandardTT';
+  line-height:9px;
+  letter-spacing:-.16px;
+  color:#5A24B8;
+}
+
+.perWord {
+  display: inline-block;
+  position: relative;
+  word-spacing: normal;
+ 
+}
+
+.perChar {
+  display: inline-block;
+  white-space: pre-wrap;
+  text-align:start;
+  padding-left:10px;
+  margin-left:-10px;
+}
+
+.perLine {
+  display: block;
+  white-space: pre-wrap;
+}
+
+
+.bold {
+  font-family : 'XSans-Bold';
+}
+
+
+/*css for offer*/
+
+#offer {
+  font-family:'XfinityBrownWeb-Bold';
+  width:300px;
+  height:250px;
+  color:#fff;
+}
+
+#offer_title {
+  font-size:12px;
+  line-height:18px;
+  font-family : 'XSans-Bold';
+  letter-spacing:0px;
+  
+}
+
+#offer_dollarSign {
+  font-size:24px;
+}
+
+#offer_price {
+  font-size:48px;
+  letter-spacing:-1px;
+}
+
+#offer_cents {
+  font-size:24px;
+  letter-spacing:-1px;
+}
+
+#offer_terms {
+  font-family : 'XfinityBrownWeb-Regular';
+  font-size:8px;
+  line-height:8px;
+  letter-spacing:-.1px;
+}
+
+#offer_agree {
+  font-family : 'XfinityBrownWeb-Regular';
+  font-size:9px;
+  line-height:9px;
+  letter-spacing:-.1px;
+}
+
+#offer_boltCopy {
+  font-family : 'XSans-Bold';
+  font-size:26px;
+  line-height:26px;
+  letter-spacing:-.1px;
+}
+
+#offer_sideBar {
+  width:0px;
+  height:0px;
+  background-color:#fff;
+}
+
+#offer_boltImage {
+  width:300px;
+  height:250px;
+}
+
+
+/* callout css */
+
+#calloutFrame {
+
+}
+
+.call_out_fontstyle {
+  font-family:'XfinityBrownWeb-Bold';
+  font-size:9px;
+  line-height:11px;
+  letter-spacing:-0.15px;
+  padding: 0px 0px 0px 0px;
+  text-align:left;
+  color: #fff;
+  /*background-color: #ffffff;*/
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border-width:1px;
+  border-style:solid;
+  border-color:rgba(245,245,247,.6);
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+
+.call_out_container {
+  overflow: hidden;
+  background-color: none;
+  border-top-right-radius: 22px;
+  border-bottom-right-radius: 22px;
+  border-top-left-radius: 22px;
+}
+
+
+#borderGlow {
+  box-shadow: 0 0 5px 1px rgba(200, 142, 244, .8);
+}
+

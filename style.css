@@ -1,0 +1,271 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background: white;
+    padding-bottom: 50px;
+}
+header {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f1a536;
+    margin-bottom: 4px;
+    padding: 16px 96px 2px;
+    text-decoration: none;
+}
+nav {
+    font-size: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    margin-left: 2rem;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #fff;
+}
+.hero {
+    background: #fff url('image/hero-image.jpg') no-repeat center center/cover;
+    height: 512px;
+    position: relative;
+    text-align: center;
+}
+.hero img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+}
+div .tag {
+    position: absolute;
+    bottom: 13.4%;
+    left: 50%;
+    transform: translateX(-60.8%);
+    background: white;
+    color: black;
+    padding: 4px 20px;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.categories {
+    padding: 20px 90px;
+    background: #fff;
+}
+.categories h2 {
+    font-size: 38px;
+    margin-bottom: -18px;
+}
+.categories p {
+    font-size: 26px;
+    margin-bottom: 23px;
+}
+.categories .cards p {
+    font-size: 20px;
+}
+.categories .cards {
+    display: flex;
+    flex-wrap: wrap;
+    text-decoration: none;
+    color: black;
+}
+.categories .cards a {
+    flex: 1 1 calc(33.333% - 20px);
+    margin: 0 9px -18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.categories .cards img {
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.categories .cards p {
+    margin-top: 10px;
+}
+.recipes {
+    padding: 20px 90px;
+    background: #dadfea;
+}
+.recipes h2 {
+    font-size: 38px;
+}
+.recipes p {
+    font-size: 26px;
+}
+.recipes .cards p {
+    font-size: 20px;
+}
+.recipes .cards {
+    display: flex;
+    text-decoration: none;
+    color: black;
+}
+.recipes .cards a {
+    flex: 1 1 calc(33.333% - 20px);
+    margin: 0 20px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+.recipes .cards img {
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.recipes .cards p {
+    margin-top: 0px;
+    background: white;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+.where-to-eat {
+    padding: 20px 90px;
+    background: #fff;
+}
+.where-to-eat h2 {
+    font-size: 38px;
+}
+.where-to-eat p {
+    font-size: 26px;
+    margin-bottom: 50px;
+}
+.where-to-eat .cards p {
+    font-size: 20px;
+}
+.where-to-eat .cards {
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    color: black;
+}
+.where-to-eat .cards a {
+    flex: 1 1 calc(33.333% - 20px);
+    margin: 20px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+.where-to-eat .cards img {
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 10px solid #dadfea;
+}
+.where-to-eat .cards p {
+    margin-top: 0px;
+    background: white;
+    text-align: center;
+}
+.recipe-hero {
+    position: relative;
+    text-align: center;
+}
+.recipe-hero img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+}
+.recipe-time {
+    padding: 20px 90px;
+    background: #dadfea;
+}
+.recipe-time h1 {
+    font-size: x-large;
+    margin: 0 0;
+}
+.recipe-time ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px 32px;
+    list-style: none;
+    font-size: x-large;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    padding-left: 0;
+    width: 60%
+}
+.recipe-time ul li {
+    font-size: medium;
+    margin-bottom: 0px;
+}
+.recipe-reviews {
+    padding: 20px 90px;
+    background: #fff;
+}
+.recipe-reviews h2 {
+    font-size: 46px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: -16px;
+}
+.recipe-reviews p {
+    font-size: x-large;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.save-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background: #a63623;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.save-btn:hover {
+    background: darken(#a63623, 30%);
+    color: black;
+}
+.quote {
+    padding: 20px 45px;
+    background: #dadfea;
+    text-align: center;
+    font-size: x-large;
+    color: #575656;
+    font-weight: bold;
+    margin: 0 58px;
+}
+.therecipe {
+    display: flex;
+    gap: 59px;
+    padding: 30px 10px;
+    margin: 20px 0;
+}
+.therecipe .ingredients {
+    flex: 1;
+    margin-left: 50px;
+}
+.therecipe .dir {
+    flex: 1;
+    margin-right: 50px;
+}
+footer {
+    padding: 45px 90px;
+    background: #f1a536;
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.content p {
+    margin: 0;
+}
+.content nav a{
+    margin-left: 24px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.content nav a:hover {
+    color: #fff;
+}
